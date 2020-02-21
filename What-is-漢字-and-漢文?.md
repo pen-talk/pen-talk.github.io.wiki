@@ -18,5 +18,5 @@ Japanese: 漢文, かんぶん, Kanbun
 
 Korean: 漢文, 간분, Kanbun
 
-Vietnamese: 漢文 Hán văn; 文言, văn ngôn
+Vietnamese: 漢文, Hán văn; 文言, văn ngôn
 
