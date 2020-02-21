@@ -10,4 +10,4 @@ Korean: 漢字, 한자, Hanja
 Vietnamese: 漢字, Hán tự (or 𡨸漢, chữ Hán)
 
 
-漢文 (used more in Japan, Korea and Vietnam) or 文言文 (used more in China) refers more to the written language of 漢字 than to the characters themselves.
+漢文 refers to Classical Chinese (called 文言文 in Modern Chinese) or, more broadly, the written language of 漢字 taken as a whole.
