@@ -12,11 +12,11 @@ Vietnamese: 漢字, Hán tự (or 𡨸漢, chữ Hán)
 
 漢文 refers to Classical Chinese (called 文言 or 文言文 in Modern Chinese and Vietnamese), or more broadly, the written language of 漢字 taken as a whole.
 
-Chinese [Mandarin]: 1. 漢文/汉文, ㄏㄢˋㄨㄣˊ, Hànwén; 2. 文言(文), ㄨㄣˊㄧㄢˊㄨㄣˊ, wényán(wén)
+Chinese [Mandarin]: 漢文/汉文, ㄏㄢˋㄨㄣˊ, Hànwén; 文言(文), ㄨㄣˊㄧㄢˊㄨㄣˊ, wényán(wén)
 
 Japanese: 漢文, かんぶん, Kanbun
 
 Korean: 漢文, 간분, Kanbun
 
-Vietnamese: 1. 漢文, Hán văn; 2. 文言(文), văn ngôn (văn)
+Vietnamese: 漢文, Hán văn; 文言(文), văn ngôn (văn)
 
