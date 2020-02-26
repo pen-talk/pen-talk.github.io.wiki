@@ -2,6 +2,8 @@
 
 Before the 20th century, pen-talking was a prominent method of discourse in Eastern Asia. For example, although a Korean speak differently from a Chinese or a Japanese, they can communicate effectively by writing down their sentences with the same script, 漢字.
 
+Yes, it means you can communicate without knowing others' language but by knowing 漢字! You have an idea what they want to say by only seeing a sequence of letters.
+
 * Chinese [Mandarin]: 筆談/笔谈, ㄅㄧˇㄊㄢˊ, bǐtán
 * Japanese: 筆談, ひつだん, hitsudan
 * Korean: 筆談, 필담, pildam
