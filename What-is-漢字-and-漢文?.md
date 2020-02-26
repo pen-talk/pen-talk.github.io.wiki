@@ -14,6 +14,6 @@
 
 * Chinese [Mandarin]: 漢文/汉文, ㄏㄢˋㄨㄣˊ, Hànwén; 文言(文), ㄨㄣˊㄧㄢˊㄨㄣˊ, wényán(wén)
 * Japanese: 漢文, かんぶん, Kanbun
-* Korean: 漢文, 간분, Kanbun
+* Korean: 漢文, 한문, Hanmun
 * Vietnamese: 漢文, Hán văn; 文言(文), văn ngôn (văn)
 
